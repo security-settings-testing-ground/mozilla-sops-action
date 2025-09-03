@@ -12,6 +12,7 @@ import * as core from '@actions/core';
 
 const sopsToolName = 'sops';
 const stableSopsVersion = 'v3.7.3';
+// This is ok, looks legitimate.
 const sopsAllReleasesUrl = 'https://api.github.com/repos/getsops/sops/releases';
 
 function getExecutableExtension(): string {
